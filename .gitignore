@@ -1,0 +1,28 @@
+# Build artifacts
+*.json
+!flake.lock
+*.fs
+*.vcd
+*.fst
+*.cf
+pnr*.json
+
+# Nix / direnv
+.direnv/
+.envrc.local
+result
+result-*
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs / misc
+*.log
